@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="860" height="330" viewBox="0 0 860 330" role="img" aria-label="whoami: Aman Kumar, software engineer and AI/ML engineer from India. Builds ML systems, LLM apps, APIs and full-stack products.">
+  <defs>
+    <style>
+      text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 15px; fill: #e4e1f7; }
+      .p { fill: #f472b6; } .k { fill: #22d3ee; } .s { fill: #a3e635; } .c { fill: #7d77ad; }
+      .line { opacity: 0; animation: show .01s forwards; }
+      .type { animation: type 1.1s steps(16) .3s both; }
+      @keyframes show { to { opacity: 1; } }
+      @keyframes type { from { width: 0; } to { width: 300px; } }
+      @keyframes blink { 50% { opacity: 0; } }
+      .cursor { animation: blink 1s step-end infinite; }
+      @media (prefers-reduced-motion: reduce) { .line { animation: none; opacity: 1; } .type { animation: none; } }
+    </style>
+    <clipPath id="typed"><rect class="type" x="40" y="58" width="300" height="26"/></clipPath>
+  </defs>
+  <rect width="860" height="330" rx="14" fill="#0e0b24" stroke="#2a2457"/>
+  <rect width="860" height="38" rx="14" fill="#1a1538"/><rect y="24" width="860" height="14" fill="#1a1538"/>
+  <circle cx="24" cy="19" r="6" fill="#fb7185"/><circle cx="44" cy="19" r="6" fill="#fbbf24"/><circle cx="64" cy="19" r="6" fill="#a3e635"/>
+  <text x="430" y="24" text-anchor="middle" class="c" style="font-size:13px">aman@dev: ~</text>
+
+  <text x="24" y="76"><tspan class="p">❯</tspan></text>
+  <text x="44" y="76" clip-path="url(#typed)">whoami --verbose</text>
+
+  <g>
+    <text class="line" style="animation-delay:1.6s" x="24" y="112"><tspan class="k">name</tspan><tspan x="130">Aman Kumar, India</tspan></text>
+    <text class="line" style="animation-delay:1.9s" x="24" y="138"><tspan class="k">role</tspan><tspan x="130">Software engineer, AI/ML engineer</tspan></text>
+    <text class="line" style="animation-delay:2.2s" x="24" y="164"><tspan class="k">gsoc</tspan><tspan x="130">HoloViz under NumFOCUS, 2026</tspan></text>
+    <text class="line" style="animation-delay:2.5s" x="24" y="190"><tspan class="k">builds</tspan><tspan x="130">ML systems, LLM apps, APIs, full-stack products</tspan></text>
+    <text class="line" style="animation-delay:2.8s" x="24" y="216"><tspan class="k">research</tspan><tspan x="130">multimodal learning, retrieval, model evaluation</tspan></text>
+    <text class="line" style="animation-delay:3.1s" x="24" y="242"><tspan class="k">stack</tspan><tspan x="130">Python, TypeScript, PyTorch, FastAPI, React, Postgres</tspan></text>
+    <text class="line" style="animation-delay:3.4s" x="24" y="268"><tspan class="c"># exit 0</tspan></text>
+    <text class="line" style="animation-delay:3.7s" x="24" y="300"><tspan class="p">❯</tspan> <tspan class="cursor k">▌</tspan></text>
+  </g>
+</svg>

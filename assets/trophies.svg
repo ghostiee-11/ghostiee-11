@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="192" viewBox="0 0 1000 192" role="img" aria-label="Trophy case: NeurIPS&#x27;25 Bronze medal, GSoC&#x27;26 NumFOCUS / HoloViz, IndiaAI National finalist, CTF BITS Pilani 1st place, Hackathons 7 wins, Kaggle Expert">
+<defs>
+<clipPath id="tc"><rect width="314" height="80" rx="14"/></clipPath>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<style>
+.n{font:700 18px -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;fill:#f5f3ff} .w{font:14px -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif}
+.shine{animation:shine 5s ease-in-out infinite} @keyframes shine{0%{transform:translateX(0)}40%,100%{transform:translateX(420px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+</defs>
+<g transform="translate(8,8)">
+<rect width="314" height="80" rx="14" fill="#0b0a1f" stroke="#2a2457"/>
+<rect width="314" height="80" rx="14" fill="#e3964f" fill-opacity=".06"/>
+<g transform="translate(24,18)" fill="none" stroke="#e3964f" stroke-width="2" stroke-linejoin="round">
+<path d="M6 2h28v10a14 14 0 0 1-28 0z" fill="#e3964f" fill-opacity=".2"/><path d="M6 6H0v4a8 8 0 0 0 7 8M34 6h6v4a8 8 0 0 1-7 8M20 26v8M12 42h16v-6H12z"/>
+</g>
+<text x="84" y="36" class="n">NeurIPS&#x27;25</text>
+<text x="84" y="58" class="w" style="fill:#e3964f">Bronze medal</text>
+<g clip-path="url(#tc)"><rect class="shine" style="animation-delay:0.00s" x="-80" width="60" height="80" fill="url(#sh)"/></g>
+</g><g transform="translate(338,8)">
+<rect width="314" height="80" rx="14" fill="#0b0a1f" stroke="#2a2457"/>
+<rect width="314" height="80" rx="14" fill="#22d3ee" fill-opacity=".06"/>
+<g transform="translate(24,18)" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linejoin="round">
+<path d="M6 2h28v10a14 14 0 0 1-28 0z" fill="#22d3ee" fill-opacity=".2"/><path d="M6 6H0v4a8 8 0 0 0 7 8M34 6h6v4a8 8 0 0 1-7 8M20 26v8M12 42h16v-6H12z"/>
+</g>
+<text x="84" y="36" class="n">GSoC&#x27;26</text>
+<text x="84" y="58" class="w" style="fill:#22d3ee">NumFOCUS / HoloViz</text>
+<g clip-path="url(#tc)"><rect class="shine" style="animation-delay:0.35s" x="-80" width="60" height="80" fill="url(#sh)"/></g>
+</g><g transform="translate(668,8)">
+<rect width="314" height="80" rx="14" fill="#0b0a1f" stroke="#2a2457"/>
+<rect width="314" height="80" rx="14" fill="#f472b6" fill-opacity=".06"/>
+<g transform="translate(24,18)" fill="none" stroke="#f472b6" stroke-width="2" stroke-linejoin="round">
+<path d="M6 2h28v10a14 14 0 0 1-28 0z" fill="#f472b6" fill-opacity=".2"/><path d="M6 6H0v4a8 8 0 0 0 7 8M34 6h6v4a8 8 0 0 1-7 8M20 26v8M12 42h16v-6H12z"/>
+</g>
+<text x="84" y="36" class="n">IndiaAI</text>
+<text x="84" y="58" class="w" style="fill:#f472b6">National finalist</text>
+<g clip-path="url(#tc)"><rect class="shine" style="animation-delay:0.70s" x="-80" width="60" height="80" fill="url(#sh)"/></g>
+</g><g transform="translate(8,104)">
+<rect width="314" height="80" rx="14" fill="#0b0a1f" stroke="#2a2457"/>
+<rect width="314" height="80" rx="14" fill="#fbbf24" fill-opacity=".06"/>
+<g transform="translate(24,18)" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linejoin="round">
+<path d="M6 2h28v10a14 14 0 0 1-28 0z" fill="#fbbf24" fill-opacity=".2"/><path d="M6 6H0v4a8 8 0 0 0 7 8M34 6h6v4a8 8 0 0 1-7 8M20 26v8M12 42h16v-6H12z"/>
+</g>
+<text x="84" y="36" class="n">CTF BITS Pilani</text>
+<text x="84" y="58" class="w" style="fill:#fbbf24">1st place</text>
+<g clip-path="url(#tc)"><rect class="shine" style="animation-delay:1.05s" x="-80" width="60" height="80" fill="url(#sh)"/></g>
+</g><g transform="translate(338,104)">
+<rect width="314" height="80" rx="14" fill="#0b0a1f" stroke="#2a2457"/>
+<rect width="314" height="80" rx="14" fill="#a3e635" fill-opacity=".06"/>
+<g transform="translate(24,18)" fill="none" stroke="#a3e635" stroke-width="2" stroke-linejoin="round">
+<path d="M6 2h28v10a14 14 0 0 1-28 0z" fill="#a3e635" fill-opacity=".2"/><path d="M6 6H0v4a8 8 0 0 0 7 8M34 6h6v4a8 8 0 0 1-7 8M20 26v8M12 42h16v-6H12z"/>
+</g>
+<text x="84" y="36" class="n">Hackathons</text>
+<text x="84" y="58" class="w" style="fill:#a3e635">7 wins</text>
+<g clip-path="url(#tc)"><rect class="shine" style="animation-delay:1.40s" x="-80" width="60" height="80" fill="url(#sh)"/></g>
+</g><g transform="translate(668,104)">
+<rect width="314" height="80" rx="14" fill="#0b0a1f" stroke="#2a2457"/>
+<rect width="314" height="80" rx="14" fill="#a78bfa" fill-opacity=".06"/>
+<g transform="translate(24,18)" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linejoin="round">
+<path d="M6 2h28v10a14 14 0 0 1-28 0z" fill="#a78bfa" fill-opacity=".2"/><path d="M6 6H0v4a8 8 0 0 0 7 8M34 6h6v4a8 8 0 0 1-7 8M20 26v8M12 42h16v-6H12z"/>
+</g>
+<text x="84" y="36" class="n">Kaggle</text>
+<text x="84" y="58" class="w" style="fill:#a78bfa">Expert</text>
+<g clip-path="url(#tc)"><rect class="shine" style="animation-delay:1.75s" x="-80" width="60" height="80" fill="url(#sh)"/></g>
+</g>
+</svg>

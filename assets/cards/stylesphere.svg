@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-label="StyleSphere: Virtual try-on with CBAM attention, CLIP search over Pinecone and an LLM styling assistant.">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0a1f"/><stop offset="1" stop-color="#1a1240"/></linearGradient>
+<linearGradient id="e" x1="0" x2="1"><stop offset="0" stop-color="#f472b6" stop-opacity="0"/><stop offset=".5" stop-color="#f472b6"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></linearGradient>
+<radialGradient id="h" cx=".9" cy=".1" r=".6"><stop offset="0" stop-color="#f472b6" stop-opacity=".22"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
+<style>
+.t{font:700 22px -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;fill:#f5f3ff} .s{font:13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#f472b6} .d{font:14.5px -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;fill:#c4c0e8}
+.m{font:600 12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#f472b6} .gl{font:22px -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;fill:#f472b6}
+.sw{animation:sw 6s 0.4s ease-in-out infinite} @keyframes sw{0%{transform:translateX(-200px)}60%,100%{transform:translateX(480px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<clipPath id="c"><rect width="480" height="200" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="480" height="200" fill="url(#g)"/><rect width="480" height="200" fill="url(#h)"/>
+<rect x="0" y="0" width="4" height="200" fill="#f472b6"/>
+<rect class="sw" y="0" width="200" height="2" fill="url(#e)"/>
+</g>
+<rect x=".5" y=".5" width="479" height="199" rx="16" fill="none" stroke="#2a2457"/>
+<text x="28" y="50" class="t">StyleSphere</text>
+<text x="446" y="52" text-anchor="end" class="gl">◐</text>
+<text x="28" y="76" class="s">HR-VITON, CLIP, LLaMA3</text>
+<text x="28" y="118" class="d">Virtual try-on with CBAM attention, CLIP search over</text><text x="28" y="140" class="d">Pinecone and an LLM styling assistant.</text>
+<rect x="367.4" y="164" width="84.60000000000001" height="22" rx="11" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".6"/>
+<text x="409.7" y="179" text-anchor="middle" class="m">SSIM 0.91</text>
+</svg>

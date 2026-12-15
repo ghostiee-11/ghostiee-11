@@ -15,7 +15,9 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ghostiee-11
-          outputs: dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+          outputs: |
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake-neon.svg?color_snake=#f472b6&color_dots=#1a1538,#3b2f7a,#6d28d9,#a78bfa,#22d3ee
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
